@@ -805,3 +805,13 @@ card-storm-wind:
   alt_cyr: "Цртежи дрвета, налета ветра и фењера"
   alt_hr: "Crteži stabla, naleta vjetra i fenjera"
   alt_ru: "Рисунки дерева, порывов ветра и фонаря"
+card-redar:
+  src: img/card-redar.jpg
+  author: vajska.rs
+  license: ilustracija / illustration
+  temp: false
+  alt: "Line drawings of a street lantern, a quill and a village water pump house"
+  alt_sr: "Crteži uličnog fenjera, pera i seoske pumpne stanice"
+  alt_cyr: "Цртежи уличног фењера, пера и сеоске пумпне станице"
+  alt_hr: "Crteži ulične svjetiljke, pera i seoske crpne stanice"
+  alt_ru: "Рисунки уличного фонаря, пера и сельской водокачки"

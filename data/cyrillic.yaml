@@ -1,4 +1,6 @@
 keep_words:
+- Android
+- iPhone
 - Vajszka
 - Józsefháza
 - Wajska
@@ -13,6 +15,8 @@ keep_words:
 - IM
 - Media
 keep_phrases:
+- Cloud City
+- Smart City Technologies
 - Haxhi Berisha
 - Kopiranje i umnožavanje zabranjeno
 - Lebendige Insel
