@@ -815,3 +815,13 @@ card-redar:
   alt_cyr: "Цртежи уличног фењера, пера и сеоске пумпне станице"
   alt_hr: "Crteži ulične svjetiljke, pera i seoske crpne stanice"
   alt_ru: "Рисунки уличного фонаря, пера и сельской водокачки"
+card-ice-warning:
+  src: img/card-ice-warning.jpg
+  author: vajska.rs
+  license: ilustracija / illustration
+  temp: false
+  alt: "Line drawings of raindrops, a tree and a lantern"
+  alt_sr: "Crteži kapi kiše, drveta i fenjera"
+  alt_cyr: "Цртежи капи кише, дрвета и фењера"
+  alt_hr: "Crteži kapi kiše, stabla i fenjera"
+  alt_ru: "Рисунки капель дождя, дерева и фонаря"
