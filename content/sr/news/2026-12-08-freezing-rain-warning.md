@@ -2,7 +2,6 @@
 title: 'Narandžasti meteo-alarm za Bačku večeras: ledena kiša i poledica do srede ujutro'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
-top: true
 author: kosta
 cover: card-ice-warning
 lead: 'RHMZ je u utorak, 8. decembra, upozorio na poledicu u celoj Srbiji: večeras i tokom noći ka sredi očekuju se slabe mešovite padavine, sneg i kiša koja će se ponegde lediti na tlu. Na Meteoalarm karti RHMZ-a Bačka, a sa njom Vajska i cela opština Bač, je pod narandžastim alarmom zbog lokalne pojave ledene kiše ili rosulje.'

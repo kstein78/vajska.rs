@@ -2,7 +2,6 @@
 title: 'Orange weather alert for Bačka tonight: freezing rain and black ice until Wednesday morning'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
-top: true
 author: kosta
 cover: card-ice-warning
 lead: 'On Tuesday, 8 December, the RHMZ warned of black ice across Serbia: this evening and overnight into Wednesday light mixed precipitation is expected, snow and rain that will freeze on the ground in places. On the RHMZ Meteoalarm map Bačka, and with it Vajska and the whole municipality of Bač, is on orange because of local freezing rain or drizzle.'
