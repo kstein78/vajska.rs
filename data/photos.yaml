@@ -825,3 +825,13 @@ card-ice-warning:
   alt_cyr: "Цртежи капи кише, дрвета и фењера"
   alt_hr: "Crteži kapi kiše, stabla i fenjera"
   alt_ru: "Рисунки капель дождя, дерева и фонаря"
+card-siren-test:
+  src: "img/card-siren-test.jpg"
+  author: "vajska.rs"
+  license: "ilustracija / illustration"
+  alt: "Line drawings of a clock showing noon, a warning siren on a mast and a tree"
+  temp: false
+  alt_sr: "Crteži sata koji pokazuje podne, sirene za uzbunjivanje na stubu i drveta"
+  alt_cyr: "Цртежи сата који показује подне, сирене за узбуњивање на стубу и дрвета"
+  alt_hr: "Crteži sata koji pokazuje podne, sirene za uzbunjivanje na stupu i stabla"
+  alt_ru: "Рисунки часов, показывающих полдень, сирены оповещения на мачте и дерева"
