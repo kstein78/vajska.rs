@@ -835,3 +835,13 @@ card-siren-test:
   alt_cyr: "Цртежи сата који показује подне, сирене за узбуњивање на стубу и дрвета"
   alt_hr: "Crteži sata koji pokazuje podne, sirene za uzbunjivanje na stupu i stabla"
   alt_ru: "Рисунки часов, показывающих полдень, сирены оповещения на мачте и дерева"
+card-water-ban:
+  src: "img/card-water-ban.jpg"
+  author: "vajska.rs"
+  license: "ilustracija / illustration"
+  alt: "Line drawings of a lantern, a fountain and water drops"
+  temp: false
+  alt_sr: "Crteži fenjera, česme i kapi vode"
+  alt_cyr: "Цртежи фењера, чесме и капи воде"
+  alt_hr: "Crteži fenjera, česme i kapi vode"
+  alt_ru: "Рисунки фонаря, источника и капель воды"
