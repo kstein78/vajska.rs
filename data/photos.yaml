@@ -845,3 +845,24 @@ card-water-ban:
   alt_cyr: "Цртежи фењера, чесме и капи воде"
   alt_hr: "Crteži fenjera, česme i kapi vode"
   alt_ru: "Рисунки фонаря, источника и капель воды"
+card-new-year-bac:
+  src: "img/card-new-year-bac.jpg"
+  author: "vajska.rs"
+  license: "ilustracija / illustration"
+  alt: "Line drawings of a steaming mug, a decorated fir tree and a gingerbread man"
+  temp: false
+  alt_sr: "Crteži šolje iz koje se puši, okićene jelke i medenjaka"
+  alt_cyr: "Цртежи шоље из које се пуши, окићене јелке и медењака"
+  alt_hr: "Crteži šalice koja se puši, okićene jelke i medenjaka"
+  alt_ru: "Рисунки дымящейся кружки, наряженной ёлки и пряничного человечка"
+shot-to-bac-2026-12-17:
+  src: "img/shot-to-bac-2026-12-17.jpg"
+  author: "Turistička organizacija opštine Bač"
+  page: "https://www.facebook.com/turistickaorganizacija.opstinebac/posts/pfbid0cZSz6QSCGqrHhfsSaNirg7LTa5K4Sic68Z14viAfkFskm8vsvNbMJdDhaVsvAdvAl"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Tourist Organisation of the Municipality of Bač, 17 December: New Year warm-up on 29 December 2026 at 16:00 on Gradski trg in Bač, stalls, children's programme, a play with donations for Barič, applications for stallholders"
+  temp: false
+  alt_sr: "Objava Turističke organizacije opštine Bač na Facebook stranici, 17. decembra: Novogodišnje zagrevanje 29. decembra 2026. u 16 časova na Gradskom trgu u Baču, štandovi, program za decu, predstava uz prilog za Barič, prijave izlagača"
+  alt_cyr: "Објава Туристичке организације општине Бач на Facebook страници, 17. децембра: Новогодишње загревање 29. децембра 2026. у 16 часова на Градском тргу у Бачу, штандови, програм за децу, представа уз прилог за Барич, пријаве излагача"
+  alt_hr: "Objava Turističke organizacije općine Bač na Facebook stranici, 17. prosinca: Novogodišnje zagrijavanje 29. prosinca 2026. u 16 sati na Gradskom trgu u Baču, štandovi, program za djecu, predstava uz prilog za Barič, prijave izlagača"
+  alt_ru: "Пост Туристической организации общины Бач в Facebook, 17 декабря: новогодний праздник 29 декабря 2026 года в 16:00 на площади Градски трг в Баче, прилавки, программа для детей, спектакль с пожертвованиями для Барича, приём заявок от участников"
