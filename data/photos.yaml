@@ -866,3 +866,13 @@ shot-to-bac-2026-12-17:
   alt_cyr: "Објава Туристичке организације општине Бач на Facebook страници, 17. децембра: Новогодишње загревање 29. децембра 2026. у 16 часова на Градском тргу у Бачу, штандови, програм за децу, представа уз прилог за Барич, пријаве излагача"
   alt_hr: "Objava Turističke organizacije općine Bač na Facebook stranici, 17. prosinca: Novogodišnje zagrijavanje 29. prosinca 2026. u 16 sati na Gradskom trgu u Baču, štandovi, program za djecu, predstava uz prilog za Barič, prijave izlagača"
   alt_ru: "Пост Туристической организации общины Бач в Facebook, 17 декабря: новогодний праздник 29 декабря 2026 года в 16:00 на площади Градски трг в Баче, прилавки, программа для детей, спектакль с пожертвованиями для Барича, приём заявок от участников"
+card-overdue-bills:
+  src: "img/card-overdue-bills.jpg"
+  author: "vajska.rs"
+  license: "illustration, © vajska.rs"
+  alt: "Line drawings of a document, water drops and stacks of coins"
+  temp: false
+  alt_sr: "Crteži dokumenta, kapi vode i naslaganih novčića"
+  alt_cyr: "Цртежи документа, капи воде и наслаганих новчића"
+  alt_hr: "Crteži dokumenta, kapi vode i naslaganih novčića"
+  alt_ru: "Рисунки документа, капель воды и стопок монет"
