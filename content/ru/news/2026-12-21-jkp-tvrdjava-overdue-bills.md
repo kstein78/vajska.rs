@@ -1,6 +1,6 @@
 ---
 title: 'JKP «Tvrđava» Bač просит погасить долги по счетам и предупреждает об отключении от водопровода'
-date: '2026-12-21T12:55:00+01:00'
+date: '2026-12-21T12:50:00+01:00'
 feed: local
 author: kosta
 cover: card-overdue-bills

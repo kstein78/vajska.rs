@@ -1,6 +1,6 @@
 ---
 title: 'JKP “Tvrđava” Bač asks residents to pay overdue bills and warns of water disconnections'
-date: '2026-12-21T12:55:00+01:00'
+date: '2026-12-21T12:50:00+01:00'
 feed: local
 author: kosta
 cover: card-overdue-bills

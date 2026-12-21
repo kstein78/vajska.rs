@@ -1,6 +1,6 @@
 ---
 title: 'JKP „Tvrđava“ Bač: podmirite zaostale račune, neredovitim platišama prijeti isključenje s vodovoda'
-date: '2026-12-21T12:55:00+01:00'
+date: '2026-12-21T12:50:00+01:00'
 feed: local
 author: kosta
 cover: card-overdue-bills

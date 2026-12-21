@@ -876,3 +876,24 @@ card-overdue-bills:
   alt_cyr: "Цртежи документа, капи воде и наслаганих новчића"
   alt_hr: "Crteži dokumenta, kapi vode i naslaganih novčića"
   alt_ru: "Рисунки документа, капель воды и стопок монет"
+card-bodjani-bazaar:
+  src: "img/card-bodjani-bazaar.jpg"
+  author: "vajska.rs"
+  license: "ilustracija / illustration"
+  alt: "Line drawings of a decorated fir tree, a gift box and a gingerbread man"
+  temp: false
+  alt_sr: "Crteži okićene jelke, poklona i medenjaka"
+  alt_cyr: "Цртежи окићене јелке, поклона и медењака"
+  alt_hr: "Crteži okićene jelke, dara i medenjaka"
+  alt_ru: "Рисунки наряженной ёлки, подарка и пряничного человечка"
+shot-bodjani-2026-12-09:
+  src: "img/shot-bodjani-2026-12-09.jpg"
+  author: "Bođani (Facebook)"
+  page: "https://www.facebook.com/reel/1661583455717854/"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the page “Bođani”, 9 December 2026: New Year bazaar in Bođani"
+  temp: false
+  alt_sr: "Objava stranice „Bođani“ na Facebook-u, 9. decembra 2026: Novogodišnji bazar u Bođanima"
+  alt_cyr: "Објава странице „Бођани“ на Facebook-у, 9. децембра 2026: Новогодишњи базар у Бођанима"
+  alt_hr: "Objava stranice „Bođani” na Facebooku, 9. prosinca 2026.: Novogodišnji bazar u Bođanima"
+  alt_ru: "Пост страницы «Бођани» в Facebook, 9 декабря 2026 года: новогодний базар в Боджанах"
